@@ -1,0 +1,2000 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LA Consulting — Юридична допомога з боргами МФО та кредитами</title>
+<meta name="description" content="Юридична фірма LA Consulting — зменшення та списання боргів МФО, захист від колекторів, реструктуризація кредитів. Безкоштовна консультація. Результат або повернення коштів.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Inter+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0F1F3D;
+    --navy-mid: #162B52;
+    --trust-blue: #1A4B8C;
+    --trust-blue-hover: #153D72;
+    --calm-grey: #F4F6FA;
+    --gold: #C8A84B;
+    --gold-light: #E8D49A;
+    --text-dark: #1C1C2E;
+    --text-mid: #4A4A6A;
+    --text-muted: #7A7A9A;
+    --success: #2E7D5E;
+    --success-light: #E8F5EF;
+    --white: #FFFFFF;
+    --border: rgba(15,31,61,0.10);
+    --border-mid: rgba(15,31,61,0.18);
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --shadow-card: 0 2px 20px rgba(15,31,61,0.08);
+    --shadow-elevated: 0 8px 40px rgba(15,31,61,0.14);
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--text-dark);
+    background: var(--white);
+    overflow-x: hidden;
+  }
+
+  /* PAGE SYSTEM */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* NAV */
+  nav {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 0 24px;
+  }
+  .nav-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .logo span { color: var(--gold); }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.78);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+  .nav-links a:hover, .nav-links a.active {
+    color: var(--white);
+    background: rgba(255,255,255,0.10);
+  }
+  .nav-cta {
+    background: var(--gold) !important;
+    color: var(--navy) !important;
+    font-weight: 600 !important;
+    padding: 9px 20px !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; }
+
+  /* STICKY EMERGENCY */
+  .sticky-emergency {
+    position: fixed;
+    right: 24px;
+    bottom: 32px;
+    z-index: 900;
+    background: var(--trust-blue);
+    color: var(--white);
+    border-radius: 50px;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 24px rgba(26,75,140,0.35);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+  .sticky-emergency:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(26,75,140,0.45); }
+  .sticky-dot {
+    width: 8px; height: 8px;
+    background: #FF4D4D;
+    border-radius: 50%;
+    animation: pulse-dot 1.5s infinite;
+  }
+  @keyframes pulse-dot {
+    0%,100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(1.3); }
+  }
+
+  /* SECTIONS */
+  .section { padding: 80px 24px; }
+  .section-inner { max-width: 1140px; margin: 0 auto; }
+  .section-dark { background: var(--navy); color: var(--white); }
+  .section-grey { background: var(--calm-grey); }
+  .section-navy-mid { background: var(--navy-mid); }
+
+  /* TYPOGRAPHY */
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: inherit;
+  }
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 3.5vw, 36px);
+    font-weight: 600;
+    line-height: 1.3;
+    color: inherit;
+  }
+  h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .gold-underline {
+    text-decoration: none;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 2px;
+  }
+  .gold-text { color: var(--gold); }
+  .mono {
+    font-family: 'Inter Mono', monospace;
+    letter-spacing: -0.02em;
+  }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  /* BUTTONS */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 28px;
+    border-radius: var(--radius-md);
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    line-height: 1;
+  }
+  .btn-primary {
+    background: var(--trust-blue);
+    color: var(--white);
+  }
+  .btn-primary:hover { background: var(--trust-blue-hover); transform: translateY(-1px); }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+  }
+  .btn-gold:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 1.5px solid rgba(255,255,255,0.35);
+  }
+  .btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.08); }
+  .btn-lg { padding: 18px 36px; font-size: 16px; border-radius: var(--radius-lg); }
+  .btn-sm { padding: 10px 18px; font-size: 13px; }
+
+  /* CARDS */
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow-card);
+  }
+  .card-dark {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+  }
+
+  /* GRID UTILS */
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: var(--navy);
+    padding: 100px 24px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: radial-gradient(ellipse at 70% 50%, rgba(26,75,140,0.5) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-content { max-width: 680px; }
+  .hero h1 { color: var(--white); margin-bottom: 20px; }
+  .hero-subtitle {
+    font-family: 'Inter Mono', monospace;
+    font-size: 15px;
+    color: var(--gold);
+    margin-bottom: 36px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .hero-subtitle::before {
+    content: '';
+    display: inline-block;
+    width: 28px;
+    height: 1.5px;
+    background: var(--gold);
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 60px; }
+  .hero-micro {
+    font-size: 13px;
+    color: rgba(255,255,255,0.50);
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .hero-micro span { display: flex; align-items: center; gap: 6px; }
+  .hero-micro svg { opacity: 0.6; }
+
+  /* COUNTER STRIP */
+  .counter-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.08);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .counter-item {
+    background: rgba(255,255,255,0.04);
+    padding: 28px 24px;
+    text-align: center;
+  }
+  .counter-value {
+    font-family: 'Inter Mono', monospace;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 500;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 6px;
+    line-height: 1;
+  }
+  .counter-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.60);
+    line-height: 1.4;
+  }
+
+  /* PAIN BLOCK */
+  .pain-block { padding: 80px 24px; }
+  .pain-quotes { margin-bottom: 48px; }
+  .pain-quote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(20px, 3vw, 28px);
+    color: rgba(255,255,255,0.75);
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    line-height: 1.4;
+  }
+  .pain-quote:first-child { border-top: 1px solid rgba(255,255,255,0.08); }
+  .pain-resolution {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 600;
+    color: var(--white);
+    margin-top: 36px;
+  }
+  .pain-resolution .gold-underline { color: var(--gold); border-color: var(--gold); }
+
+  /* PROCESS STEPS */
+  .process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2px; position: relative; }
+  .step-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 32px 24px;
+    position: relative;
+    transition: box-shadow 0.2s;
+    border-radius: 0;
+  }
+  .step-card:first-child { border-radius: var(--radius-lg) 0 0 var(--radius-lg); }
+  .step-card:last-child { border-radius: 0 var(--radius-lg) var(--radius-lg) 0; }
+  .step-card:hover { box-shadow: var(--shadow-elevated); z-index: 2; }
+  .step-num {
+    font-family: 'Inter Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .step-title { font-size: 18px; font-weight: 600; color: var(--text-dark); margin-bottom: 8px; }
+  .step-desc { font-size: 14px; color: var(--text-mid); margin-bottom: 12px; }
+  .step-tag {
+    display: inline-block;
+    background: var(--calm-grey);
+    color: var(--text-mid);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 20px;
+  }
+  .step-tooltip {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    color: var(--white);
+    padding: 16px 20px;
+    font-size: 13px;
+    line-height: 1.6;
+    z-index: 10;
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    box-shadow: var(--shadow-elevated);
+  }
+  .step-card:hover .step-tooltip { display: block; }
+
+  /* CALCULATOR */
+  .calc-wrap {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-elevated);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .calc-inputs { padding: 48px; }
+  .calc-result {
+    background: var(--navy);
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .calc-field { margin-bottom: 28px; }
+  .calc-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-mid);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .calc-debt-display {
+    font-family: 'Inter Mono', monospace;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  input[type="range"] {
+    width: 100%;
+    height: 4px;
+    appearance: none;
+    background: var(--border-mid);
+    border-radius: 2px;
+    outline: none;
+    cursor: pointer;
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px; height: 20px;
+    background: var(--trust-blue);
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid var(--white);
+    box-shadow: 0 0 0 2px var(--trust-blue);
+  }
+  .radio-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  .radio-btn input { display: none; }
+  .radio-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1.5px solid var(--border-mid);
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-mid);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .radio-btn:has(input:checked) {
+    background: var(--trust-blue);
+    border-color: var(--trust-blue);
+    color: var(--white);
+  }
+  .debt-type-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+  .type-btn {
+    border: 1.5px solid var(--border-mid);
+    background: var(--white);
+    border-radius: var(--radius-md);
+    padding: 12px 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-mid);
+  }
+  .type-btn:hover { border-color: var(--trust-blue); color: var(--trust-blue); }
+  .type-btn.selected { background: var(--trust-blue); border-color: var(--trust-blue); color: var(--white); }
+  .progress-bar-wrap {
+    background: rgba(255,255,255,0.12);
+    border-radius: 100px;
+    height: 10px;
+    margin: 16px 0;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--success), #3DAF7E);
+    border-radius: 100px;
+    transition: width 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .chance-label {
+    font-family: 'Inter Mono', monospace;
+    font-size: 48px;
+    font-weight: 500;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .chance-sub { font-size: 14px; color: rgba(255,255,255,0.60); margin-bottom: 32px; }
+  .savings-row {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  .savings-row-label { font-size: 12px; color: rgba(255,255,255,0.50); margin-bottom: 4px; }
+  .savings-row-value {
+    font-family: 'Inter Mono', monospace;
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--white);
+  }
+  .savings-row-value.green { color: #5ED3A0; }
+  .strategy-badge {
+    background: rgba(200,168,75,0.15);
+    border: 1px solid rgba(200,168,75,0.30);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    margin-bottom: 24px;
+  }
+  .strategy-badge-label { font-size: 11px; color: rgba(255,255,255,0.50); text-transform: uppercase; letter-spacing: 0.1em; }
+  .strategy-badge-value { font-size: 15px; font-weight: 600; color: var(--gold); margin-top: 4px; }
+
+  /* CASES */
+  .cases-filter { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+  .filter-btn {
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border-mid);
+    background: var(--white);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-mid);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .filter-btn.active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+  }
+  .cases-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .case-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow-card);
+    transition: box-shadow 0.2s;
+  }
+  .case-card:hover { box-shadow: var(--shadow-elevated); }
+  .case-num {
+    font-family: 'Inter Mono', monospace;
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+  }
+  .case-person { font-size: 15px; font-weight: 600; color: var(--text-dark); margin-bottom: 4px; }
+  .case-meta { font-size: 13px; color: var(--text-mid); margin-bottom: 20px; }
+  .case-numbers { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+  .case-num-item { background: var(--calm-grey); border-radius: var(--radius-md); padding: 12px; }
+  .case-num-label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+  .case-num-value { font-family: 'Inter Mono', monospace; font-size: 18px; font-weight: 500; color: var(--text-dark); }
+  .case-num-value.green { color: var(--success); }
+  .case-days {
+    background: var(--success-light);
+    color: var(--success);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+  .case-quote {
+    font-style: italic;
+    font-size: 14px;
+    color: var(--text-mid);
+    border-left: 2px solid var(--gold);
+    padding-left: 14px;
+  }
+  .case-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 14px;
+  }
+  .tag-mfo { background: #FFF3E0; color: #E65100; }
+  .tag-bank { background: #E3F2FD; color: #0D47A1; }
+  .tag-collector { background: #F3E5F5; color: #4A148C; }
+
+  /* TRUST BLOCK */
+  .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+  .trust-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    box-shadow: var(--shadow-card);
+  }
+  .trust-icon {
+    width: 48px; height: 48px;
+    background: var(--calm-grey);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--trust-blue);
+    font-size: 22px;
+  }
+  .doc-modal-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--trust-blue);
+    cursor: pointer;
+    margin-top: 8px;
+    padding: 6px 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(26,75,140,0.20);
+    transition: all 0.2s;
+    background: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+  }
+  .doc-modal-trigger:hover { background: rgba(26,75,140,0.06); }
+  /* Modal */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal-box {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    max-width: 500px;
+    width: 100%;
+    position: relative;
+  }
+  .modal-close {
+    position: absolute;
+    top: 20px; right: 20px;
+    background: var(--calm-grey);
+    border: none;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--text-mid);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .doc-placeholder {
+    background: var(--calm-grey);
+    border-radius: var(--radius-lg);
+    padding: 48px;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 2px dashed var(--border-mid);
+  }
+  .doc-stamp {
+    width: 64px; height: 64px;
+    background: var(--trust-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    font-size: 28px;
+    color: var(--white);
+  }
+
+  /* FAQ */
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+  }
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 22px 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-dark);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .faq-icon {
+    width: 24px; height: 24px;
+    background: var(--calm-grey);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 16px;
+    color: var(--trust-blue);
+    transition: transform 0.3s;
+  }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-answer {
+    display: none;
+    padding: 0 0 22px 0;
+    font-size: 15px;
+    color: var(--text-mid);
+    line-height: 1.7;
+  }
+  .faq-item.open .faq-answer { display: block; }
+  .faq-answer strong { color: var(--text-dark); font-weight: 600; }
+
+  /* CTA FORM SECTION */
+  .cta-section {
+    background: var(--navy);
+    padding: 100px 24px;
+  }
+  .cta-inner {
+    max-width: 620px;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .cta-form {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    margin-top: 40px;
+    text-align: left;
+  }
+  .form-field { margin-bottom: 16px; }
+  .form-label { display: block; font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.60); margin-bottom: 6px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .form-input {
+    width: 100%;
+    padding: 14px 18px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: var(--radius-md);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+  }
+  .form-input:focus { border-color: rgba(200,168,75,0.5); }
+  .form-input::placeholder { color: rgba(255,255,255,0.30); }
+  textarea.form-input { resize: vertical; min-height: 100px; }
+  .form-submit {
+    width: 100%;
+    padding: 18px;
+    background: var(--gold);
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 8px;
+  }
+  .form-submit:hover { background: var(--gold-light); transform: translateY(-1px); }
+  .form-micro {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 16px;
+  }
+  .form-micro span {
+    font-size: 12px;
+    color: rgba(255,255,255,0.40);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .checkmark { color: var(--success); font-size: 13px; }
+
+  /* FOOTER */
+  footer {
+    background: #080E1A;
+    padding: 48px 24px 32px;
+    color: rgba(255,255,255,0.45);
+    font-size: 14px;
+  }
+  .footer-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 12px;
+    display: block;
+  }
+  .footer-desc { font-size: 13px; line-height: 1.7; margin-bottom: 16px; }
+  .footer-contact { font-size: 13px; margin-bottom: 6px; }
+  .footer-contact a { color: var(--gold); text-decoration: none; }
+  .footer-col h4 { color: rgba(255,255,255,0.70); font-size: 12px; font-weight: 600; letter-spacing: 0.10em; text-transform: uppercase; margin-bottom: 16px; }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 8px; }
+  .footer-links a { color: rgba(255,255,255,0.45); text-decoration: none; font-size: 13px; transition: color 0.2s; cursor: pointer; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.07);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: gap;
+    gap: 16px;
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  .footer-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius-md);
+    padding: 8px 14px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.35);
+  }
+  .footer-badge .dot { width: 6px; height: 6px; background: var(--success); border-radius: 50%; }
+
+  /* GUARANTEE STRIP */
+  .guarantee-strip {
+    background: var(--calm-grey);
+    padding: 32px 24px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .guarantee-items {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .guarantee-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .guarantee-icon {
+    font-size: 20px;
+    color: var(--gold);
+    line-height: 1;
+    margin-top: 2px;
+  }
+  .guarantee-text strong { display: block; font-size: 14px; font-weight: 600; color: var(--text-dark); }
+  .guarantee-text span { font-size: 12px; color: var(--text-mid); }
+
+  /* PAGE-SPECIFIC: MICROLOAN */
+  .micro-hero {
+    background: var(--navy);
+    padding: 80px 24px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .micro-hero::after {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(200,168,75,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .micro-hero-inner { max-width: 1140px; margin: 0 auto; position: relative; z-index: 1; }
+  .gift-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(200,168,75,0.12);
+    border: 1px solid rgba(200,168,75,0.25);
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .gift-badge:hover { background: rgba(200,168,75,0.20); }
+  .results-list { list-style: none; margin: 0 0 32px; }
+  .results-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+  }
+  .result-check { color: #5ED3A0; font-size: 16px; flex-shrink: 0; margin-top: 2px; }
+  .min-badge {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.10);
+    border-radius: var(--radius-md);
+    padding: 14px 20px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+  .law-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 40px; }
+  .law-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    border-left: 4px solid var(--gold);
+  }
+  .law-num { font-family: 'Inter Mono', monospace; font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.08em; margin-bottom: 8px; }
+  .law-title { font-size: 15px; font-weight: 600; color: var(--text-dark); margin-bottom: 6px; }
+  .law-desc { font-size: 13px; color: var(--text-mid); }
+  .wartime-block {
+    background: linear-gradient(135deg, #1A3260 0%, #0F1F3D 100%);
+    border: 1px solid rgba(200,168,75,0.20);
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+  }
+  .flag-icon { font-size: 48px; flex-shrink: 0; }
+  .wartime-title { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+  .wartime-desc { font-size: 14px; color: rgba(255,255,255,0.70); margin-bottom: 20px; }
+
+  /* ACCORDION */
+  .accordion-item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .accordion-header {
+    width: 100%;
+    background: var(--white);
+    border: none;
+    text-align: left;
+    padding: 20px 24px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-dark);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+  }
+  .accordion-header:hover { background: var(--calm-grey); }
+  .accordion-icon { font-size: 18px; color: var(--trust-blue); transition: transform 0.3s; }
+  .accordion-item.open .accordion-icon { transform: rotate(45deg); }
+  .accordion-body { display: none; padding: 0 24px 24px; }
+  .accordion-item.open .accordion-body { display: block; }
+  .case-result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .case-result-row:last-child { border-bottom: none; }
+  .case-result-label { font-size: 14px; color: var(--text-mid); }
+  .case-result-value { font-family: 'Inter Mono', monospace; font-size: 18px; font-weight: 500; color: var(--success); }
+
+  /* RATING STARS */
+  .stars { color: #F59E0B; letter-spacing: 2px; font-size: 18px; }
+
+  /* SECTION HEADING */
+  .section-heading { text-align: center; margin-bottom: 48px; }
+  .section-heading h2 { margin-bottom: 12px; }
+  .section-heading p { font-size: 16px; color: var(--text-mid); max-width: 520px; margin: 0 auto; }
+
+  /* DISCLAIMER */
+  .disclaimer {
+    background: #FFF8E7;
+    border: 1px solid #F5D170;
+    border-radius: var(--radius-md);
+    padding: 14px 20px;
+    font-size: 13px;
+    color: #795000;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    margin-bottom: 32px;
+  }
+  .disclaimer-icon { font-size: 16px; flex-shrink: 0; }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    .calc-wrap { grid-template-columns: 1fr; }
+    .calc-inputs, .calc-result { padding: 32px 24px; }
+    .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+    .nav-links { display: none; }
+    .wartime-block { flex-direction: column; gap: 20px; }
+    .step-card:first-child, .step-card:last-child { border-radius: var(--radius-md); }
+    .step-card { border-radius: var(--radius-md); }
+    .process-steps { grid-template-columns: 1fr; gap: 12px; }
+    .counter-strip { grid-template-columns: 1fr; }
+    .counter-item + .counter-item { border-top: 1px solid rgba(255,255,255,0.08); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-inner">
+    <a class="logo" onclick="showPage('home')"><span>LA</span> Consulting</a>
+    <ul class="nav-links">
+      <li><a onclick="showPage('home')" id="nav-home" class="active">Головна</a></li>
+      <li><a onclick="showPage('microloan')" id="nav-microloan">Юрист по мікрозаймам</a></li>
+      <li><a onclick="showPage('credit')" id="nav-credit">Адвокат по кредитам</a></li>
+      <li><a href="https://chat.la.co.ua/r8xpla" class="nav-cta">Безкоштовна консультація</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- STICKY EMERGENCY -->
+<a class="sticky-emergency" id="sticky-btn" href="https://chat.la.co.ua/r8xpla">
+  <span class="sticky-dot"></span>
+  Зателефонувати зараз
+</a>
+
+<!-- MODAL: Document verification -->
+<div class="modal-overlay" id="doc-modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('doc-modal')">✕</button>
+    <h3 style="margin-bottom:8px; color:var(--text-dark)">Свідоцтво про право надання правової допомоги</h3>
+    <p style="font-size:13px; color:var(--text-mid); margin-bottom:24px">ТОВ «ЛА Консалтінг – юридична фірма» · ЄДРПОУ 44560204</p>
+    <div class="doc-placeholder">
+      <div class="doc-stamp">⚖</div>
+      <p style="font-size:14px; color:var(--text-mid); margin-bottom:8px">Свідоцтво про реєстрацію</p>
+      <p style="font-family:'Inter Mono',monospace; font-size:18px; font-weight:500; color:var(--text-dark)">44560204</p>
+    </div>
+    <a href="https://usr.minjust.gov.ua" style="display:flex; align-items:center; gap:8px; font-size:14px; color:var(--trust-blue); text-decoration:none; font-weight:500;">
+      ↗ Перевірити в реєстрі Мін'юсту
+    </a>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE: HOME -->
+<!-- ============================================================ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <span class="eyebrow">Юридична фірма · Київ · Вся Україна</span>
+        <h1>Ваш борг — це юридична задача, а не вирок.</h1>
+        <div class="hero-subtitle">
+          Ми вирішили 6 520 таких задач.
+        </div>
+        <div class="hero-actions">
+          <a href="https://chat.la.co.ua/r8xpla" class="btn btn-gold btn-lg">Безкоштовна консультація</a>
+          <a href="https://chat.la.co.ua/r8xpla" class="btn btn-outline btn-lg">Дізнатись вартість</a>
+        </div>
+        <div class="hero-micro">
+          <span><span class="checkmark">✓</span> Без передоплати</span>
+          <span><span class="checkmark">✓</span> Конфіденційно</span>
+          <span><span class="checkmark">✓</span> Відповідь за 15 хвилин</span>
+          <span><span class="checkmark">✓</span> Пн–Нд 6:00–23:00</span>
+        </div>
+      </div>
+    </div>
+    <div style="max-width:1140px; margin:48px auto 0; padding: 0;">
+      <div class="counter-strip">
+        <div class="counter-item">
+          <span class="counter-value mono" data-target="880000000" data-prefix="₴">₴0</span>
+          <span class="counter-label">списаних боргів клієнтів</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-value mono" data-target="6520">0</span>
+          <span class="counter-label">успішно закритих справ</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-value mono" data-target="97" data-suffix="%">0%</span>
+          <span class="counter-label">успішних рішень</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-value mono" style="font-size:28px;">Дія</span>
+          <span class="counter-label">офіційно через Дія.Підпис</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIN BLOCK -->
+  <section class="section section-dark pain-block">
+    <div class="section-inner">
+      <span class="eyebrow">Ми розуміємо, що відбувається</span>
+      <div class="pain-quotes">
+        <p class="pain-quote">«Дзвонять по кілька разів на день — і мені, і рідним»</p>
+        <p class="pain-quote">«Погрожують приїхати додому і описати майно»</p>
+        <p class="pain-quote">«Сума боргу вже більша за те, що я брала»</p>
+        <p class="pain-quote">«Не знаю, з чого починати — боюся зробити ще гірше»</p>
+      </div>
+      <p class="pain-resolution">Це нормально. І це — <span class="gold-underline">вирішується.</span></p>
+      <p style="margin-top:20px; font-size:16px; color:rgba(255,255,255,0.60); max-width:540px;">Ми не осудимо і не зберемо передоплату наперед. Перший крок — безкоштовна розмова з юристом, де ви зрозумієте, що саме можна зробити у вашому випадку.</p>
+      <div style="margin-top:32px;">
+        <a href="https://chat.la.co.ua/r8xpla" class="btn btn-gold">Поговорити з юристом безкоштовно →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Процес роботи</span>
+        <h2 style="color:var(--text-dark)">Чотири кроки до вирішення</h2>
+        <p>Прозоро і без жаргону. Наведіть курсор на крок, щоб дізнатись деталі.</p>
+      </div>
+      <div class="process-steps">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <div class="step-title">Аналіз боргів</div>
+          <div class="step-desc">Вивчаємо вашу ситуацію і знаходимо правові підстави</div>
+          <span class="step-tag">Безкоштовно</span>
+          <div class="step-tooltip">Юрист перевіряє договори, розраховує реальну суму боргу, виявляє незаконні нарахування. Від вас потрібні копії договорів або назви МФО.</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <div class="step-title">Стратегія</div>
+          <div class="step-desc">Обираємо оптимальний шлях: реструктуризація, списання або суд</div>
+          <span class="step-tag">3–5 днів</span>
+          <div class="step-tooltip">Готуємо письмовий план з очікуваним результатом у цифрах. Ви підписуєте договір лише якщо погоджуєтесь із стратегією.</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <div class="step-title">Переговори</div>
+          <div class="step-desc">Діємо від вашого імені — ви не спілкуєтесь з МФО і колекторами</div>
+          <span class="step-tag">до 60 днів</span>
+          <div class="step-tooltip">Надсилаємо претензії, ведемо переговори, зупиняємо дзвінки. У разі необхідності — подаємо до суду.</div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <div class="step-title">Закриття</div>
+          <div class="step-desc">Отримуємо документи, що підтверджують результат</div>
+          <span class="step-tag">Документи</span>
+          <div class="step-tooltip">Довідки про закриття боргу, судові рішення, підтвердження реструктуризації — все в офіційній письмовій формі.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Калькулятор</span>
+        <h2 style="color:var(--text-dark)">Оцінка ваших шансів</h2>
+        <p>Вкажіть ситуацію — отримайте орієнтовний прогноз. Безкоштовно, без даних про вас.</p>
+      </div>
+      <div class="calc-wrap">
+        <div class="calc-inputs">
+          <div class="calc-field">
+            <span class="calc-label">Тип боргу</span>
+            <div class="debt-type-grid" id="debt-types">
+              <button class="type-btn selected" data-type="mfo" onclick="selectType(this)">МФО</button>
+              <button class="type-btn" data-type="bank" onclick="selectType(this)">Банк</button>
+              <button class="type-btn" data-type="collector" onclick="selectType(this)">Колектор</button>
+            </div>
+          </div>
+          <div class="calc-field">
+            <span class="calc-label">Сума боргу</span>
+            <div class="calc-debt-display" id="debt-display">₴ 50 000</div>
+            <input type="range" id="debt-slider" min="10000" max="500000" step="5000" value="50000" oninput="updateCalc()">
+            <div style="display:flex; justify-content:space-between; margin-top:6px;">
+              <span style="font-size:12px; color:var(--text-muted)">₴10 000</span>
+              <span style="font-size:12px; color:var(--text-muted)">₴500 000</span>
+            </div>
+          </div>
+          <div class="calc-field">
+            <span class="calc-label">Термін прострочення</span>
+            <div class="radio-group" id="delay-group">
+              <label class="radio-btn"><input type="radio" name="delay" value="0" onchange="updateCalc()">До 3 міс</label>
+              <label class="radio-btn"><input type="radio" name="delay" value="1" checked onchange="updateCalc()">3–12 міс</label>
+              <label class="radio-btn"><input type="radio" name="delay" value="2" onchange="updateCalc()">Більше року</label>
+            </div>
+          </div>
+        </div>
+        <div class="calc-result">
+          <span class="eyebrow">Ваш прогноз</span>
+          <div class="chance-label" id="chance-num">78%</div>
+          <div class="chance-sub">шанс на позитивний результат</div>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-fill" id="progress-fill" style="width:78%"></div>
+          </div>
+          <div class="savings-row">
+            <div class="savings-row-label">Орієнтовна економія</div>
+            <div class="savings-row-value green" id="savings-val">₴ 30 000</div>
+          </div>
+          <div class="savings-row">
+            <div class="savings-row-label">Реальна сума до сплати</div>
+            <div class="savings-row-value" id="remains-val">₴ 20 000</div>
+          </div>
+          <div class="strategy-badge" style="margin-top:20px;">
+            <div class="strategy-badge-label">Рекомендована стратегія</div>
+            <div class="strategy-badge-value" id="strategy-val">Досудова реструктуризація</div>
+          </div>
+          <a href="https://chat.la.co.ua/r8xpla" class="btn btn-gold" style="width:100%; justify-content:center;">
+            Отримати точний розрахунок →
+          </a>
+          <p style="font-size:12px; color:rgba(255,255,255,0.35); margin-top:12px; text-align:center">Розрахунок орієнтовний. Точний прогноз — після безкоштовної консультації.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Результати нашої роботи</span>
+        <h2 style="color:var(--text-dark)">Реальні справи — реальні цифри</h2>
+      </div>
+      <div class="cases-filter">
+        <button class="filter-btn active" onclick="filterCases('all', this)">Всі</button>
+        <button class="filter-btn" onclick="filterCases('mfo', this)">МФО</button>
+        <button class="filter-btn" onclick="filterCases('bank', this)">Банк</button>
+        <button class="filter-btn" onclick="filterCases('collector', this)">Колектор</button>
+      </div>
+      <div class="cases-grid" id="cases-grid">
+        <div class="case-card" data-cat="mfo">
+          <div class="case-num">СПРАВА №1240</div>
+          <span class="case-tag tag-mfo">МФО · Є Гроші</span>
+          <div class="case-person">Олена В., 34 роки</div>
+          <div class="case-meta">Харків · 3 МФО одночасно</div>
+          <div class="case-numbers">
+            <div class="case-num-item">
+              <div class="case-num-label">Борг</div>
+              <div class="case-num-value">₴87 000</div>
+            </div>
+            <div class="case-num-item">
+              <div class="case-num-label">Списано</div>
+              <div class="case-num-value green">₴71 400</div>
+            </div>
+          </div>
+          <div class="case-days">47 днів · 82% економії</div>
+          <p class="case-quote">«Я вже не вірила, що вийду з цього. Дякую, що не осудили.»</p>
+        </div>
+        <div class="case-card" data-cat="bank">
+          <div class="case-num">СПРАВА №1198</div>
+          <span class="case-tag tag-bank">Банк · Кредит</span>
+          <div class="case-person">Михайло Т., 47 років</div>
+          <div class="case-meta">Одеса · Банківський кредит</div>
+          <div class="case-numbers">
+            <div class="case-num-item">
+              <div class="case-num-label">Борг</div>
+              <div class="case-num-value">₴145 000</div>
+            </div>
+            <div class="case-num-item">
+              <div class="case-num-label">Списано</div>
+              <div class="case-num-value green">₴98 000</div>
+            </div>
+          </div>
+          <div class="case-days">61 день · 68% економії</div>
+          <p class="case-quote">«Вперше за два роки сплю спокійно. Вирішили за те, що я сам не міг.»</p>
+        </div>
+        <div class="case-card" data-cat="mfo">
+          <div class="case-num">СПРАВА №1175</div>
+          <span class="case-tag tag-mfo">МФО · Манівео</span>
+          <div class="case-person">Наталія С., 39 років</div>
+          <div class="case-meta">Дніпро · 4 МФО + банк</div>
+          <div class="case-numbers">
+            <div class="case-num-item">
+              <div class="case-num-label">Борг</div>
+              <div class="case-num-value">₴60 489</div>
+            </div>
+            <div class="case-num-item">
+              <div class="case-num-label">Оскаржено</div>
+              <div class="case-num-value green">₴52 489</div>
+            </div>
+          </div>
+          <div class="case-days">38 днів · зменшено до ₴8 000</div>
+          <p class="case-quote">«Брала позику «до зарплати», а виросло в кошмар. Вийшла за місяць.»</p>
+        </div>
+        <div class="case-card" data-cat="collector">
+          <div class="case-num">СПРАВА №1102</div>
+          <span class="case-tag tag-collector">Колектор</span>
+          <div class="case-person">Ірина Д., 43 роки</div>
+          <div class="case-meta">Львів · Переданий борг колектору</div>
+          <div class="case-numbers">
+            <div class="case-num-item">
+              <div class="case-num-label">Борг</div>
+              <div class="case-num-value">₴38 000</div>
+            </div>
+            <div class="case-num-item">
+              <div class="case-num-label">Результат</div>
+              <div class="case-num-value green">₴0</div>
+            </div>
+          </div>
+          <div class="case-days">52 дні · повне списання</div>
+          <p class="case-quote">«Дзвінки зупинились наступного дня після того, як я підписала договір.»</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BLOCK -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Чому нам можна довіряти</span>
+        <h2 style="color:var(--text-dark)">Документи, юристи, гарантії</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon">⚖</div>
+          <div>
+            <h3 style="margin-bottom:6px">Ліцензована компанія</h3>
+            <p style="font-size:14px; color:var(--text-mid); margin-bottom:10px">ТОВ «ЛА Консалтінг» зареєстрована в реєстрі Мін'юсту України. ЄДРПОУ 44560204.</p>
+            <button class="doc-modal-trigger" onclick="openModal('doc-modal')">↗ Перевірити свідоцтво</button>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">👥</div>
+          <div>
+            <h3 style="margin-bottom:6px">8 практикуючих юристів</h3>
+            <p style="font-size:14px; color:var(--text-mid)">Дипломовані спеціалісти з фінансового права, банківських спорів і захисту боржників. Середній досвід — 7 років.</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">📄</div>
+          <div>
+            <h3 style="margin-bottom:6px">Результат або повернення</h3>
+            <p style="font-size:14px; color:var(--text-mid)">Гарантія прописана в договорі — якщо не досягаємо результату, повертаємо кошти. Без виключень.</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">🔒</div>
+          <div>
+            <h3 style="margin-bottom:6px">Повна конфіденційність</h3>
+            <p style="font-size:14px; color:var(--text-mid)">Жодних даних третім особам. Консультація онлайн або по телефону — без відвідування офісу і без зайвих питань.</p>
+          </div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon">⏱</div>
+          <div>
+            <h3 style="margin-bottom:6px">Відповідь за 15 хвилин</h3>
+            <p style="font-size:14px; color:var(--text-mid)">Індивідуальний асистент 24/7. Пн–Нд 6:00–23:00 у всіх представництвах по Україні.</p>
+          </div>
+        </div>
+        <div class="trust-card" style="border: 1.5px solid var(--gold);">
+          <div class="trust-icon" style="background: rgba(200,168,75,0.12); color: var(--gold);">★</div>
+          <div>
+            <h3 style="margin-bottom:6px">4.7 ⭐ — рейтинг клієнтів</h3>
+            <p style="font-size:14px; color:var(--text-mid)">95% клієнтів залишаються більше року. Понад 700 звернень щороку по всій Україні.</p>
+            <a href="https://consultant.kiev.ua/uk/la-konsalitng-vidguki/" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:500; display:inline-block; margin-top:8px;">Читати відгуки ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Запитання та відповіді</span>
+        <h2 style="color:var(--text-dark)">Те, що вас турбує</h2>
+      </div>
+      <div style="max-width:720px; margin:0 auto;">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Чи можуть мене посадити за несплату МФО?<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><strong>Ні.</strong> Несплата позики — це цивільно-правовий спір, не кримінальний. Кримінальна відповідальність настає лише у випадку навмисного шахрайства при отриманні кредиту (ст. 190 КК). Якщо ви взяли кредит і не можете платити через об'єктивні обставини — це не злочин. МФО нарошно лякають цим.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Що буде з моєю квартирою або машиною?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Арешт майна можливий лише за рішенням суду. <strong>МФО не мають права описувати майно самостійно</strong> — це незаконно. Ми зупиняємо будь-які неправомірні дії з першого дня роботи. Якщо вже є виконавче провадження — ми оскаржуємо його.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Колектори погрожують — що робити прямо зараз?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Зберігайте спокій і запишіть розмову (це законно). <strong>Колектори не мають права погрожувати, дзвонити вночі або розголошувати вашу ситуацію третім особам</strong> (ст. 25 ЗУ «Про споживче кредитування»). Зателефонуйте нам — зупинимо дзвінки протягом 1–3 днів законними методами.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Чому ви не берете передоплату?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Тому що ми зацікавлені в результаті, а не в оплаті. <strong>Наша модель: частина оплати — після досягнення результату.</strong> Так у вас є гарантія, що ми будемо працювати до кінця. Повна структура оплати прописується в договорі перед підписанням.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Скільки часу займає реструктуризація?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Досудова реструктуризація — <strong>від 14 до 60 днів.</strong> Судовий процес — від 2 до 6 місяців. Зупинка дзвінків і блокування незаконних вимог — <strong>від 1 до 3 днів</strong> після підписання договору.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">Я хочу перевірити вашу компанію — де ліцензії?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Повністю підтримуємо — це правильно. ТОВ «ЛА Консалтінг» зареєстрована за ЄДРПОУ 44560204 і перевіряється в реєстрі Мін'юсту. Вище є кнопка «Перевірити свідоцтво». Також можна перевірити нас через <a href="https://opendatabot.ua" style="color:var(--trust-blue)">Opendatabot</a>.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FORM -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <span class="eyebrow">Перший крок</span>
+      <h2 style="color:var(--white)">Перший крок нічого не коштує</h2>
+      <p style="color:rgba(255,255,255,0.60); margin-top:12px; font-size:16px;">Юрист аналізує вашу ситуацію, пояснює варіанти і відповідає на питання. Без тиску і без зобов'язань.</p>
+      <div class="cta-form">
+        <div class="form-field">
+          <label class="form-label">Ваше ім'я</label>
+          <input type="text" class="form-input" placeholder="Як до вас звертатись?">
+        </div>
+        <div class="form-field">
+          <label class="form-label">Телефон</label>
+          <input type="tel" class="form-input" placeholder="+380 00 000 0000">
+        </div>
+        <div class="form-field">
+          <label class="form-label">Коротко опишіть ситуацію</label>
+          <textarea class="form-input" placeholder="МФО / банк / сума / що відбувається..."></textarea>
+        </div>
+        <button class="form-submit" onclick="window.location.href='https://chat.la.co.ua/r8xpla'">Отримати консультацію безкоштовно</button>
+        <div class="form-micro">
+          <span><span class="checkmark">✓</span> Конфіденційно</span>
+          <span><span class="checkmark">✓</span> Без тиску</span>
+          <span><span class="checkmark">✓</span> Без передоплати</span>
+          <span><span class="checkmark">✓</span> Відповідь за 15 хв</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE: MICROLOAN -->
+<!-- ============================================================ -->
+<div class="page" id="page-microloan">
+
+  <section class="micro-hero">
+    <div class="micro-hero-inner">
+      <a class="gift-badge" href="https://chat.la.co.ua/34hdv2">🎁 ПОДАРУНОК — Інструкція «Як зупинити дзвінки МФО» — отримати безкоштовно</a>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;">
+        <div>
+          <span class="eyebrow">Юрист по мікрозаймах</span>
+          <h1 style="color:var(--white); margin-bottom:16px">Юрист та Адвокат по Мікрозаймах в Україні</h1>
+          <p style="color:rgba(255,255,255,0.70); margin-bottom:28px; font-size:16px">Зменшуємо борг від 30% до 80%. Зупиняємо дзвінки. Скасовуємо незаконні нарахування.</p>
+          <div class="min-badge">⚡ Працюємо з боргами від 30 000 грн</div>
+          <div style="display:flex; gap:14px; flex-wrap:wrap;">
+            <a href="https://chat.la.co.ua/34hdv2" class="btn btn-gold btn-lg">Безкоштовна консультація</a>
+            <a href="https://chat.la.co.ua/34hdv2" class="btn btn-outline">Вартість послуг</a>
+          </div>
+          <div style="margin-top:16px; display:flex; align-items:center; gap:8px;">
+            <span class="stars">★★★★★</span>
+            <span style="font-size:14px; color:rgba(255,255,255,0.55)">4.7 · 700+ клієнтів на рік</span>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">Що ви отримаєте</span>
+          <ul class="results-list">
+            <li><span class="result-check">✓</span> Погашення/списання боргів від 30% до 80%</li>
+            <li><span class="result-check">✓</span> Зупинка дзвінків від МФО і колекторів</li>
+            <li><span class="result-check">✓</span> Зменшення відсотків і штрафів до 70%</li>
+            <li><span class="result-check">✓</span> Реструктуризація / розстрочення</li>
+            <li><span class="result-check">✓</span> Скасування застави, іпотеки, поруки</li>
+            <li><span class="result-check">✓</span> Дострокове погашення і викуп боргу</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY IT'S LEGAL -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Юридична основа</span>
+        <h2 style="color:var(--text-dark)">Чому це законно?</h2>
+        <p>Ми не обіцяємо «чудес». Кожна дія — підкріплена нормою закону.</p>
+      </div>
+      <div class="law-cards">
+        <div class="law-card">
+          <div class="law-num">Стаття 17 ЗУ «Про споживче кредитування»</div>
+          <div class="law-title">Право на реструктуризацію</div>
+          <div class="law-desc">Боржник має право звернутись до кредитора з вимогою реструктуризації — МФО зобов'язане розглянути і відповісти.</div>
+        </div>
+        <div class="law-card">
+          <div class="law-num">Кодекс України з процедур банкрутства від 21.10.2019</div>
+          <div class="law-title">Банкрутство фізичних осіб</div>
+          <div class="law-desc">Фізична особа може розпочати процедуру банкрутства і списати борги, що перевищують активи.</div>
+        </div>
+        <div class="law-card">
+          <div class="law-num">Стаття 25 ч.8 ЗУ «Про споживче кредитування»</div>
+          <div class="law-title">Заборона тиску на третіх осіб</div>
+          <div class="law-desc">МФО і колектори не мають права повідомляти родичів, роботодавців або сусідів про ваш борг. Це пряме порушення закону.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WARTIME BLOCK -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="wartime-block">
+        <div class="flag-icon">🇺🇦</div>
+        <div>
+          <div class="wartime-title">Закон захищає ваш дім, поки він захищає країну</div>
+          <div class="wartime-desc">Якщо ваш чоловік, брат або батько служать у ЗСУ — МФО <strong style="color:var(--gold)">не мають права нараховувати штрафи і відсотки</strong> під час воєнного стану. Ці права поширюються і на членів родини.</div>
+          <a href="https://chat.la.co.ua/34hdv2" class="btn btn-gold">Дізнатись про пільги для сімей ЗСУ →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MFO CASES -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Наші кейси по МФО</span>
+        <h2 style="color:var(--text-dark)">Конкретні МФО — конкретні результати</h2>
+      </div>
+      <div id="mfo-accordion">
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">Є Гроші — зменшення з ₴60 489 до ₴8 000 <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">Початкова сума боргу</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">₴60 489</span></div>
+            <div class="case-result-row"><span class="case-result-label">Результат</span><span class="case-result-value">Зменшено до ₴8 000</span></div>
+            <div class="case-result-row"><span class="case-result-label">Економія</span><span class="case-result-value">₴52 489 (87%)</span></div>
+            <p style="margin-top:16px; font-size:14px; color:var(--text-mid)">Клієнтка взяла кредит на 5 000 грн «до зарплати». Через прострочки і пролонгації борг виріс до 60 489 грн. Ми оскаржили нарахування як непропорційні — суд визнав їх завищеними і списав.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">Манівео — повне списання відсотків <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">Початкова сума боргу</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">₴43 200</span></div>
+            <div class="case-result-row"><span class="case-result-label">Результат</span><span class="case-result-value">Сплачено лише тіло кредиту</span></div>
+            <div class="case-result-row"><span class="case-result-label">Відсотки і штрафи</span><span class="case-result-value">Списано повністю</span></div>
+            <p style="margin-top:16px; font-size:14px; color:var(--text-mid)">Під час воєнного стану нарахування відсотків обмежені законом. Ми довели, що МФО порушило ці норми — суд скасував всі відсотки. Клієнт сплатив лише суму, яку реально отримував.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">Кредит 7 — реструктуризація без суду <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">Сума боргу</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">₴28 000</span></div>
+            <div class="case-result-row"><span class="case-result-label">Результат</span><span class="case-result-value">Розстрочка на 18 місяців</span></div>
+            <div class="case-result-row"><span class="case-result-label">Платіж</span><span class="case-result-value">₴1 200 / міс без відсотків</span></div>
+            <p style="margin-top:16px; font-size:14px; color:var(--text-mid)">Досягли реструктуризації без судового розгляду. Клієнт платить комфортну суму без штрафів і дзвінків.</p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">СС Лоун, Займер, Алекскредит — комплексне рішення <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">Кількість МФО</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">3 одночасно</span></div>
+            <div class="case-result-row"><span class="case-result-label">Загальний борг</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">₴92 000</span></div>
+            <div class="case-result-row"><span class="case-result-label">Результат</span><span class="case-result-value">₴31 000 (66% списано)</span></div>
+            <p style="margin-top:16px; font-size:14px; color:var(--text-mid)">Ведемо переговори з кількома МФО паралельно. Клієнтка мала боргову спіраль з трьох позик — ми зупинили її і вийшли з мінімальними витратами.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA MINI -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <span class="eyebrow">Готові допомогти</span>
+      <h2 style="color:var(--white)">Отримайте безкоштовну консультацію</h2>
+      <p style="color:rgba(255,255,255,0.60); margin:12px 0 32px; font-size:16px">Юрист по мікрозаймах відповість протягом 15 хвилин.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap; justify-content:center;">
+        <a href="https://chat.la.co.ua/34hdv2" class="btn btn-gold btn-lg">Безкоштовна консультація</a>
+        <a href="https://chat.la.co.ua/34hdv2" class="btn btn-outline btn-lg">🎁 Отримати подарунок</a>
+      </div>
+      <p style="font-size:13px; color:rgba(255,255,255,0.35); margin-top:20px">Конфіденційно · Без тиску · Без передоплати</p>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ -->
+<!-- PAGE: CREDIT -->
+<!-- ============================================================ -->
+<div class="page" id="page-credit">
+
+  <section class="micro-hero">
+    <div class="micro-hero-inner">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;">
+        <div>
+          <span class="eyebrow">Адвокат по кредитам</span>
+          <h1 style="color:var(--white); margin-bottom:16px">Безкоштовна консультація юриста по кредитних спорах</h1>
+          <p style="color:rgba(255,255,255,0.70); margin-bottom:28px; font-size:16px">Банки, виконавчі написи, арешт рахунків — вирішуємо конфіденційно по всій Україні.</p>
+          <div style="display:flex; gap:14px; flex-wrap:wrap; margin-bottom:20px;">
+            <a href="https://chat.la.co.ua/qb3hsh" class="btn btn-gold btn-lg">Безкоштовна консультація</a>
+            <a href="https://chat.la.co.ua/qb3hsh" class="btn btn-outline">Дізнатись ціну</a>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span class="stars">★★★★★</span>
+            <span style="font-size:14px; color:rgba(255,255,255,0.55)">4.7 · Одні з кращих юристів України по кредитних спорах</span>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">В наших силах</span>
+          <ul class="results-list">
+            <li><span class="result-check">✓</span> Припинення дзвінків вам та рідним</li>
+            <li><span class="result-check">✓</span> Погашення/списання боргів від 30% до 80%</li>
+            <li><span class="result-check">✓</span> Зменшення відсотків і штрафів до 70%</li>
+            <li><span class="result-check">✓</span> Оскарження виконавчого напису нотаріуса</li>
+            <li><span class="result-check">✓</span> Реструктуризація / розстрочка</li>
+            <li><span class="result-check">✓</span> Заморожування кредиту</li>
+            <li><span class="result-check">✓</span> Банкрутство фізичних осіб</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCLAIMER -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="disclaimer">
+        <span class="disclaimer-icon">⚠️</span>
+        <span><strong>Важливо:</strong> Якщо у вас борги по аліментах, комуналці, штрафах або податках — ця послуга не підходить. Ми спеціалізуємось виключно на банківських кредитах і МФО.</span>
+      </div>
+
+      <div class="section-heading" style="margin-bottom:32px;">
+        <span class="eyebrow" style="color:var(--trust-blue)">Чому нам довіряють</span>
+        <h2 style="color:var(--text-dark)">Три факти про нашу команду</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="text-align:center;">
+          <div style="font-size:36px; margin-bottom:12px;">⚖</div>
+          <h3 style="margin-bottom:8px;">Юристи всіх напрямків</h3>
+          <p style="font-size:14px; color:var(--text-mid);">В команді юристи з фінансового, банківського та цивільного права — і бухгалтери для комплексного вирішення.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div style="font-size:36px; margin-bottom:12px;">🏆</div>
+          <h3 style="margin-bottom:8px;">Кращі по кредитних спорах</h3>
+          <p style="font-size:14px; color:var(--text-mid);">98% позитивних рішень у спорах з банками і МФО. Понад 1200 закритих справ.</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div style="font-size:36px; margin-bottom:12px;">📊</div>
+          <h3 style="margin-bottom:8px;">700+ клієнтів на рік</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Щороку ми допомагаємо понад 700 клієнтам по всій Україні — офіційно, по договору.</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:32px;">
+        <a href="https://chat.la.co.ua/qb3hsh" class="btn btn-primary btn-lg">Дізнатися ціну послуги →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREDIT CASES -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Судова практика</span>
+        <h2 style="color:var(--text-dark)">Результати нашої роботи</h2>
+        <p>Реальні кейси з назвами МФО, сумами і посиланнями на судовий реєстр.</p>
+      </div>
+      <div id="credit-accordion">
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">Справа Колейчик В.В. + Дорошкевич В.Л. · №757/29593/20-ц <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">Результат</span><span class="case-result-value">Виконавчий напис визнано таким, що не підлягає виконанню</span></div>
+            <div class="case-result-row"><span class="case-result-label">Номер справи</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">757/29593/20-ц</span></div>
+            <p style="margin-top:16px; font-size:14px; color:var(--text-mid);">Оскаржили виконавчий напис нотаріуса. Суд визнав його незаконним — виконання зупинено.</p>
+            <a href="https://reyestr.court.gov.ua" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:500; display:inline-block; margin-top:12px;">↗ Перевірити в реєстрі суду</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">Справа Горай О.С. + Малкова М.В. · №761/36019/20 <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">Кредитор</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">Вердикт Капітал</span></div>
+            <div class="case-result-row"><span class="case-result-label">Результат</span><span class="case-result-value">Виконавчий напис від «Вердикт Капітал» скасовано</span></div>
+            <div class="case-result-row"><span class="case-result-label">Номер справи</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">761/36019/20</span></div>
+            <a href="https://reyestr.court.gov.ua" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:500; display:inline-block; margin-top:12px;">↗ Перевірити в реєстрі суду</a>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" onclick="toggleAccordion(this)">Є Гроші — оскарження суми з ₴60 489 до ₴8 000 <span class="accordion-icon">+</span></button>
+          <div class="accordion-body">
+            <div class="case-result-row"><span class="case-result-label">МФО</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">Є Гроші</span></div>
+            <div class="case-result-row"><span class="case-result-label">Початкова сума</span><span style="font-family:'Inter Mono',monospace; color:var(--text-dark)">₴60 489</span></div>
+            <div class="case-result-row"><span class="case-result-label">Оскаржено до</span><span class="case-result-value">₴8 000</span></div>
+            <p style="margin-top:16px; font-size:14px; color:var(--text-mid);">Суд визнав відсотки і штрафи непропорційними — в 7.5 рази вищими за тіло кредиту. Зменшено відповідно до принципу розумності.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUB-SERVICES -->
+  <section class="section section-grey">
+    <div class="section-inner">
+      <div class="section-heading">
+        <span class="eyebrow" style="color:var(--trust-blue)">Підпослуги</span>
+        <h2 style="color:var(--text-dark)">Спеціалізовані напрямки</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="cursor:pointer; transition: box-shadow 0.2s;" onmouseenter="this.style.boxShadow='0 8px 40px rgba(15,31,61,0.14)'" onmouseleave="this.style.boxShadow=''">
+          <div style="color:var(--gold); font-size:24px; margin-bottom:12px;">📋</div>
+          <h3 style="margin-bottom:8px; color:var(--text-dark)">Оскарження виконавчого напису</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Скасовуємо незаконні виконавчі написи нотаріусів. Зупиняємо стягнення до рішення суду.</p>
+          <a href="https://chat.la.co.ua/qb3hsh" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:600; margin-top:12px; display:block;">Дізнатись більше →</a>
+        </div>
+        <div class="card" style="cursor:pointer; transition: box-shadow 0.2s;" onmouseenter="this.style.boxShadow='0 8px 40px rgba(15,31,61,0.14)'" onmouseleave="this.style.boxShadow=''">
+          <div style="color:var(--gold); font-size:24px; margin-bottom:12px;">🛡</div>
+          <h3 style="margin-bottom:8px; color:var(--text-dark)">Антиколектор</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Зупиняємо незаконний тиск колекторів. Подаємо скарги в НБУ і прокуратуру.</p>
+          <a href="https://chat.la.co.ua/qb3hsh" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:600; margin-top:12px; display:block;">Дізнатись більше →</a>
+        </div>
+        <div class="card" style="cursor:pointer; transition: box-shadow 0.2s;" onmouseenter="this.style.boxShadow='0 8px 40px rgba(15,31,61,0.14)'" onmouseleave="this.style.boxShadow=''">
+          <div style="color:var(--gold); font-size:24px; margin-bottom:12px;">⚖</div>
+          <h3 style="margin-bottom:8px; color:var(--text-dark)">Суд з банком</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Представляємо інтереси в суді. 98% успішних рішень у спорах з банками.</p>
+          <a href="https://chat.la.co.ua/qb3hsh" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:600; margin-top:12px; display:block;">Дізнатись більше →</a>
+        </div>
+        <div class="card" style="cursor:pointer; transition: box-shadow 0.2s;" onmouseenter="this.style.boxShadow='0 8px 40px rgba(15,31,61,0.14)'" onmouseleave="this.style.boxShadow=''">
+          <div style="color:var(--gold); font-size:24px; margin-bottom:12px;">🔓</div>
+          <h3 style="margin-bottom:8px; color:var(--text-dark)">Банкрутство фіз. осіб</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Офіційне банкрутство — законний спосіб списати непосильні борги і почати чисту сторінку.</p>
+          <a href="https://chat.la.co.ua/qb3hsh" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:600; margin-top:12px; display:block;">Дізнатись більше →</a>
+        </div>
+        <div class="card" style="cursor:pointer; transition: box-shadow 0.2s;" onmouseenter="this.style.boxShadow='0 8px 40px rgba(15,31,61,0.14)'" onmouseleave="this.style.boxShadow=''">
+          <div style="color:var(--gold); font-size:24px; margin-bottom:12px;">🏦</div>
+          <h3 style="margin-bottom:8px; color:var(--text-dark)">Зняття арешту</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Розблоковуємо рахунки і картки. Закриваємо виконавчі провадження.</p>
+          <a href="https://chat.la.co.ua/r8xpla" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:600; margin-top:12px; display:block;">Дізнатись більше →</a>
+        </div>
+        <div class="card" style="cursor:pointer; transition: box-shadow 0.2s;" onmouseenter="this.style.boxShadow='0 8px 40px rgba(15,31,61,0.14)'" onmouseleave="this.style.boxShadow=''">
+          <div style="color:var(--gold); font-size:24px; margin-bottom:12px;">❄</div>
+          <h3 style="margin-bottom:8px; color:var(--text-dark)">Заморожування кредиту</h3>
+          <p style="font-size:14px; color:var(--text-mid);">Зупиняємо нарахування відсотків і штрафів на час переговорів або судового процесу.</p>
+          <a href="https://chat.la.co.ua/qb3hsh" style="font-size:13px; color:var(--trust-blue); text-decoration:none; font-weight:600; margin-top:12px; display:block;">Дізнатись більше →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <span class="eyebrow">Кредитний спір</span>
+      <h2 style="color:var(--white)">Перша консультація — безкоштовно</h2>
+      <p style="color:rgba(255,255,255,0.60); margin:12px 0 32px; font-size:16px">Юрист по кредитах відповість протягом 15 хвилин. Конфіденційно і без зобов'язань.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap; justify-content:center;">
+        <a href="https://chat.la.co.ua/qb3hsh" class="btn btn-gold btn-lg">Безкоштовна консультація</a>
+        <a href="https://chat.la.co.ua/qb3hsh" class="btn btn-outline btn-lg">Дізнатися ціну послуги</a>
+      </div>
+      <p style="font-size:13px; color:rgba(255,255,255,0.35); margin-top:20px">Конфіденційно · Без тиску · Без передоплати · Відповідь за 15 хв</p>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ -->
+<!-- GUARANTEE STRIP (shown on all pages) -->
+<!-- ============================================================ -->
+<div class="guarantee-strip">
+  <div class="guarantee-items">
+    <div class="guarantee-item">
+      <span class="guarantee-icon">⚖</span>
+      <div class="guarantee-text"><strong>Гарантуємо законність</strong><span>Підкреслюємо нормативною базою</span></div>
+    </div>
+    <div class="guarantee-item">
+      <span class="guarantee-icon">🎓</span>
+      <div class="guarantee-text"><strong>Дипломовані спеціалісти</strong><span>Тільки практикуючі юристи</span></div>
+    </div>
+    <div class="guarantee-item">
+      <span class="guarantee-icon">📄</span>
+      <div class="guarantee-text"><strong>Тільки по договору</strong><span>Гарантуємо результат</span></div>
+    </div>
+    <div class="guarantee-item">
+      <span class="guarantee-icon">🕐</span>
+      <div class="guarantee-text"><strong>Асистент 24/7</strong><span>Пн–Нд 6:00–23:00</span></div>
+    </div>
+    <div class="guarantee-item">
+      <span class="guarantee-icon">🔒</span>
+      <div class="guarantee-text"><strong>Конфіденційно</strong><span>Жодних даних третім особам</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <span class="footer-logo"><span style="color:var(--gold)">LA</span> Consulting</span>
+      <p class="footer-desc">Юридична фірма ТОВ «ЛА Консалтінг». Захист боржників — законне зменшення та списання боргів МФО і банків по всій Україні.</p>
+      <p class="footer-contact">📍 01024, Київ, вул. Шовковична 24</p>
+      <p class="footer-contact">🕐 Пн–Нд: 9:00–19:00 (офіс) · 6:00–23:00 (представництва)</p>
+      <p class="footer-contact" style="margin-top:8px;"><a href="https://chat.la.co.ua/r8xpla">Написати в чат →</a></p>
+    </div>
+    <div>
+      <h4>Послуги</h4>
+      <ul class="footer-links">
+        <li><a onclick="showPage('microloan')">Юрист по мікрозаймах</a></li>
+        <li><a onclick="showPage('credit')">Адвокат по кредитам</a></li>
+        <li><a href="https://chat.la.co.ua/r8xpla">Зняття арешту</a></li>
+        <li><a href="https://chat.la.co.ua/r8xpla">Антиколектор</a></li>
+        <li><a href="https://chat.la.co.ua/r8xpla">Банкрутство фіз. осіб</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Компанія</h4>
+      <ul class="footer-links">
+        <li><a href="#">Хто ми</a></li>
+        <li><a href="https://consultant.kiev.ua/uk/la-konsalitng-vidguki/">Відгуки</a></li>
+        <li><a href="#" onclick="openModal('doc-modal')">Ліцензія</a></li>
+        <li><a href="#">Блог</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Представництва</h4>
+      <ul class="footer-links">
+        <li><a>Вінниця</a></li><li><a>Дніпро</a></li>
+        <li><a>Запоріжжя</a></li><li><a>Харків</a></li>
+        <li><a>Одеса</a></li><li><a>Львів</a></li>
+        <li><a>Ужгород</a></li>
+        <li><a style="color:rgba(255,255,255,0.30)">+ 18 міст</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 ТОВ «ЛА Консалтінг» · ЄДРПОУ 44560204</span>
+    <div class="footer-badge"><span class="dot"></span> Онлайн-консультації по всій Україні</div>
+  </div>
+</footer>
+
+<script>
+  // PAGE NAVIGATION
+  function showPage(name) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + name).classList.add('active');
+    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    const navEl = document.getElementById('nav-' + name);
+    if (navEl) navEl.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // ANIMATED COUNTERS
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const prefix = el.dataset.prefix || '';
+    const suffix = el.dataset.suffix || '';
+    const duration = 2000;
+    const start = performance.now();
+
+    function update(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(target * ease);
+
+      if (target >= 1000000) {
+        el.textContent = prefix + current.toLocaleString('uk-UA');
+      } else {
+        el.textContent = prefix + current.toLocaleString('uk-UA') + suffix;
+      }
+
+      if (progress < 1) requestAnimationFrame(update);
+    }
+    requestAnimationFrame(update);
+  }
+
+  // Intersection Observer for counters
+  const counters = document.querySelectorAll('.counter-value[data-target]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCounter(e.target);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  counters.forEach(c => observer.observe(c));
+
+  // CALCULATOR
+  let debtType = 'mfo';
+
+  function selectType(btn) {
+    document.querySelectorAll('.type-btn').forEach(b => b.classList.remove('selected'));
+    btn.classList.add('selected');
+    debtType = btn.dataset.type;
+    updateCalc();
+  }
+
+  function updateCalc() {
+    const debt = parseInt(document.getElementById('debt-slider').value);
+    document.getElementById('debt-display').textContent = '₴ ' + debt.toLocaleString('uk-UA');
+
+    const delayEl = document.querySelector('input[name="delay"]:checked');
+    const delay = delayEl ? parseInt(delayEl.value) : 1;
+
+    let baseChance = debtType === 'mfo' ? 82 : debtType === 'bank' ? 74 : 68;
+    if (delay === 0) baseChance -= 8;
+    if (delay === 2) baseChance += 6;
+    baseChance = Math.min(96, Math.max(55, baseChance));
+
+    let savingsRate = debtType === 'mfo' ? 0.65 : debtType === 'bank' ? 0.52 : 0.45;
+    if (delay === 2) savingsRate += 0.08;
+
+    const savings = Math.round(debt * savingsRate);
+    const remains = debt - savings;
+
+    const strategies = {
+      'mfo': delay === 2 ? 'Судове оскарження нарахувань' : 'Досудова реструктуризація',
+      'bank': delay === 2 ? 'Банкрутство фізичної особи' : 'Переговори з банком',
+      'collector': 'Оскарження переданого боргу'
+    };
+
+    document.getElementById('chance-num').textContent = baseChance + '%';
+    document.getElementById('progress-fill').style.width = baseChance + '%';
+    document.getElementById('savings-val').textContent = '₴ ' + savings.toLocaleString('uk-UA');
+    document.getElementById('remains-val').textContent = '₴ ' + remains.toLocaleString('uk-UA');
+    document.getElementById('strategy-val').textContent = strategies[debtType];
+  }
+
+  // CASES FILTER
+  function filterCases(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.case-card').forEach(c => {
+      c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'block' : 'none';
+    });
+  }
+
+  // FAQ
+  function toggleFaq(btn) {
+    const item = btn.parentElement;
+    item.classList.toggle('open');
+  }
+
+  // ACCORDION
+  function toggleAccordion(btn) {
+    const item = btn.parentElement;
+    item.classList.toggle('open');
+  }
+
+  // MODAL
+  function openModal(id) {
+    document.getElementById(id).classList.add('open');
+  }
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('open');
+  }
+  document.querySelectorAll('.modal-overlay').forEach(m => {
+    m.addEventListener('click', function(e) {
+      if (e.target === this) this.classList.remove('open');
+    });
+  });
+
+  // STICKY visibility
+  window.addEventListener('scroll', () => {
+    const sticky = document.getElementById('sticky-btn');
+    if (window.scrollY > 400) {
+      sticky.style.opacity = '1';
+      sticky.style.transform = 'translateY(0)';
+    } else {
+      sticky.style.opacity = '0';
+      sticky.style.transform = 'translateY(10px)';
+    }
+  });
+  document.getElementById('sticky-btn').style.cssText += 'opacity:0; transform:translateY(10px); transition: all 0.3s;';
+
+  // Init calculator
+  updateCalc();
+</script>
+</body>
+</html>
